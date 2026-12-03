@@ -1,0 +1,139 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #090e1f, #172554, #312e81);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    backdrop-filter: blur(20px);
+}
+
+h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.container h2::after {
+    content: "Stay focused. Stay productive.";
+    display: block;
+    font-size: 12px;
+    color: #a5b4fc;
+    font-weight: 400;
+    margin-top: 8px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #475569;
+    outline: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #a5b4fc;
+}
+
+input:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 12px rgba(129,140,248,0.3);
+}
+
+button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(129,140,248,0.4);
+}
+
+ul {
+    list-style: none;
+    margin-top: 25px;
+}
+
+li {
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: appear 0.3s ease;
+}
+
+li:hover {
+    background: rgba(129,140,248,0.2);
+    transform: translateX(5px);
+    border-color: #818cf8;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 23px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
